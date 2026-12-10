@@ -1,4 +1,4 @@
-# Appia Foundation Sandbox
+# Appia GitHub Practice Space
 
 Welcome! This repository is a **practice space** for Appia Foundation members. It exists so you can get comfortable with the GitHub workflow we will use to host and develop Appia specifications, without any risk of breaking something real.
 
