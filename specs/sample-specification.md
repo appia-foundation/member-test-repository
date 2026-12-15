@@ -19,7 +19,7 @@ This document does not cover the design of widgets or the commercial terms under
 The following documents are referred to in the text in such a way that some or all of their content constitutes requirements of this document.
 
 - ISO/IEC 17000:2020, *Conformity assessment: Vocabulary and general principles*
-
+making changes
 ## 3. Terms and definitions
 
 For the purposes of this document, the following terms and definitions apply.
